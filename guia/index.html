@@ -136,7 +136,7 @@
   .video-em-producao{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;max-width:860px;border:1px dashed var(--line);border-radius:16px;background:var(--card);overflow:hidden;text-align:center}
   .video-em-producao img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
   .video-em-producao span{position:relative;font-family:Sora;font-size:1.15rem;font-weight:600;color:#fff;background:rgba(12,12,16,.7);padding:.6em 1.1em;border-radius:999px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -178,7 +178,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>As empresas que mais usam IA no Brasil já separam dois perfis de entrada: o <strong>AI Engineer</strong>, que constrói por dentro da máquina (modelos, código, sistemas), e o <strong>AI Builder</strong>, que vem de qualquer área (administração, direito, marketing, design) e usa a IA para resolver problemas do negócio, sem precisar programar a fundo. O iFood paga para formar os dois. Este guia explica cada perfil, como funciona a seleção desse tipo de programa e entrega um plano de 12 semanas para você se preparar sozinho, com cursos grátis do INEMA.CLUB e a IA que você já usa. Serve para a próxima turma do iFood, para outros programas parecidos e para quem quer usar IA de verdade no trabalho que já tem.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Plano Builder ou Engineer: descubra o seu perfil, siga a trilha, faça um projeto com número, monte o portfólio, treine a seleção e chegue pronto" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
 </div></section>
@@ -275,6 +275,54 @@
     <div class="card"><h3>🔁 Serve além do iFood</h3><p>Os dois perfis aparecem em outras empresas com outros nomes. O projeto com número serve para estágio, emprego, promoção ou o seu próprio negócio.</p></div>
     <div class="card"><h3>🚫 Não é do iFood</h3><p>O INEMA não tem ligação com o programa. Usamos o programa porque é público e mostra bem o que as empresas estão procurando.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o plano de 12 semanas e os cursos indicados são gratuitos. Para o treino, a versão grátis do ChatGPT, do Claude ou do Gemini já dá conta. O plano não cobra por uso. Se quiser uma assinatura de IA, confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Faz o teste de perfil, monta o plano, ajuda no projeto e treina a seleção com você. Cada conversa gasta o limite do seu plano, grátis ou pago.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Nada para instalar. O guia abre no navegador e o plano é um texto para ler, copiar ou imprimir, sem gastar IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ler o guia e o plano de 12 semanas</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar o pedido, descobrir o perfil e montar o plano</td><td data-l="Quem faz">🧠 a IA que você já usa</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Fazer 3 tarefas da semana com IA e anotar o tempo</td><td data-l="Quem faz">🧠 a IA, com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Seguir os cursos da trilha do seu perfil</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Criar o projeto-prova, um agente ou uma automação</td><td data-l="Quem faz">🧠 a IA, com você</td><td data-l="O que gasta">limite do seu plano; outra ferramenta pode cobrar</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Treinar as 6 etapas da seleção</td><td data-l="Quem faz">🧠 a IA no papel de avaliador</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+</table></div>
+<p class="cu-n">O que pode encarecer é o projeto-prova: o plano não define a ferramenta, então confira o preço no site oficial antes de escolher uma paga.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você se preparar em 12 semanas para uma vaga de entrada em IA, com um projeto para mostrar e a seleção treinada com a sua IA. Para isso, você recebe tudo o que está na lista abaixo. O plano e os cursos são grátis; você copia os pedidos e cola no ChatGPT, no Claude ou no Gemini, e a versão gratuita já dá conta.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Pedido do treinador</strong><span>faz da sua IA um treinador: ela testa o seu perfil, monta o plano, ajuda a escolher o projeto e treina a seleção.</span></div></li>
+<li><div><strong>Plano de 12 semanas</strong><span>mostra o que fazer em cada fase e o que entregar no fim dela, com cerca de 5 horas por semana.</span></div></li>
+<li><div><strong>Treino da entrevista por mensagem</strong><span>põe a IA no papel do robô de recrutamento: 8 perguntas curtas, nota de 0 a 10 e aviso do que ficou vago.</span></div></li>
+<li><div><strong>Treino de lógica</strong><span>pede 5 problemas de raciocínio, um por vez, com 3 minutos cada, e a explicação do caminho mais curto.</span></div></li>
+<li><div><strong>Treino da sua história</strong><span>ajuda a contar em 2 minutos de onde você veio, o que já construiu com IA e por que você.</span></div></li>
+<li><div><strong>Treino do caso ou da entrevista técnica</strong><span>traz um pedido por perfil: problema de negócio para o Builder, perguntas técnicas para o Engineer.</span></div></li>
+<li><div><strong>Treino da conversa com a liderança</strong><span>põe a IA no papel de líder do time: ela ouve o seu projeto, faz 3 perguntas difíceis e diz se contrataria você.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Comparação dos dois perfis</strong><span>compara Builder e Engineer: onde cada um trabalha, a formação típica e se precisa programar a fundo.</span></div></li>
+<li><div><strong>Trilhas de cursos grátis</strong><span>indica 2 cursos para começar e mais 3 para cada perfil, na ordem de fazer, com os links.</span></div></li>
+<li><div><strong>Roteiro do projeto-prova</strong><span>orienta a criar um projeto para alguém real, medir antes e depois e resumir tudo em uma página.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

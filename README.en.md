@@ -36,6 +36,33 @@ Be honest: if I'm weak in something, tell me.
 - AI Engineer: computer science, software engineering, mathematics, statistics, physics. AI Builder: any educational background, no in-depth coding required.
 - Sources: [official announcement](https://institucional.ifood.com.br/releases/programa-gen-ia/) · [careers page](https://carreiras.ifood.com.br/gen-ai/).
 
+## How much it costs
+
+The guide, the 12-week plan, and the recommended courses are free. For practice, the free version of ChatGPT, Claude, or Gemini is enough. The plan doesn't charge per use. If you want an AI subscription, check the price on the official website.
+
+- **🧠 AI:** It runs the profile test, builds the plan, helps with the project, and practices the selection process with you. Each conversation counts toward your plan's usage limit, free or paid.
+- **⚙️ Software, no AI:** Nothing to install. The guide opens in your browser, and the plan is a text you can read, copy, or print without using any AI.
+
+## What’s in the kit
+
+This kit helps you prepare in 12 weeks for an entry-level AI job, with a project to show and the selection process practiced with your AI. Here’s what you get:
+
+**The main pieces**
+
+- **[Coach prompt](README.en.md)**: turns your AI into a coach: it tests your profile, builds the plan, helps you choose the project, and trains you for the selection process.
+- **[12-week plan (in Portuguese)](PLANO.md)**: shows what to do in each phase and what to deliver at the end of it, with about 5 hours a week.
+- **[Chat interview practice (in Portuguese)](PLANO.md)**: puts the AI in the role of the recruiting bot: 8 short questions, a score from 0 to 10, and a note on what was vague.
+- **[Logic practice (in Portuguese)](PLANO.md)**: asks for 5 reasoning problems, one at a time, with 3 minutes each, and an explanation of the shortest path.
+- **[Your story practice (in Portuguese)](PLANO.md)**: helps you tell in 2 minutes where you came from, what you have already built with AI, and why you.
+- **[Case or technical interview practice (in Portuguese)](PLANO.md)**: includes one prompt per profile: a business problem for the Builder, technical questions for the Engineer.
+- **[Leadership conversation practice (in Portuguese)](PLANO.md)**: puts the AI in the role of team leader: it listens to your project, asks 3 tough questions, and says whether it would hire you.
+
+**What comes with it**
+
+- **[Comparison of the two profiles (in Portuguese)](PLANO.md)**: compares Builder and Engineer: where each one works, the typical background, and whether in-depth programming is needed.
+- **[Free course tracks (in Portuguese)](PLANO.md)**: points to 2 courses to start with and 3 more for each profile, in the order to take them, with the links.
+- **[Proof project roadmap (in Portuguese)](PLANO.md)**: guides you to create a project for a real person, measure before and after, and sum it all up on one page.
+
 ---
 
 ## The Process, from Start to Finish

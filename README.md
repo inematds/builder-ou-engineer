@@ -36,6 +36,33 @@ Seja honesto: se eu estiver fraco em algo, diga.
 - AI Engineer: computação, engenharia de software, matemática, estatística, física. AI Builder: qualquer formação, sem código profundo.
 - Fontes: [comunicado oficial](https://institucional.ifood.com.br/releases/programa-gen-ia/) · [página de carreiras](https://carreiras.ifood.com.br/gen-ai/).
 
+## Quanto custa
+
+O guia, o plano de 12 semanas e os cursos indicados são gratuitos. Para o treino, a versão grátis do ChatGPT, do Claude ou do Gemini já dá conta. O plano não cobra por uso. Se quiser uma assinatura de IA, confira o preço no site oficial.
+
+- **🧠 IA:** Faz o teste de perfil, monta o plano, ajuda no projeto e treina a seleção com você. Cada conversa gasta o limite do seu plano, grátis ou pago.
+- **⚙️ Programa, sem IA:** Nada para instalar. O guia abre no navegador e o plano é um texto para ler, copiar ou imprimir, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você se preparar em 12 semanas para uma vaga de entrada em IA, com um projeto para mostrar e a seleção treinada com a sua IA. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido do treinador](README.md)**: faz da sua IA um treinador: ela testa o seu perfil, monta o plano, ajuda a escolher o projeto e treina a seleção.
+- **[Plano de 12 semanas](PLANO.md)**: mostra o que fazer em cada fase e o que entregar no fim dela, com cerca de 5 horas por semana.
+- **[Treino da entrevista por mensagem](PLANO.md)**: põe a IA no papel do robô de recrutamento: 8 perguntas curtas, nota de 0 a 10 e aviso do que ficou vago.
+- **[Treino de lógica](PLANO.md)**: pede 5 problemas de raciocínio, um por vez, com 3 minutos cada, e a explicação do caminho mais curto.
+- **[Treino da sua história](PLANO.md)**: ajuda a contar em 2 minutos de onde você veio, o que já construiu com IA e por que você.
+- **[Treino do caso ou da entrevista técnica](PLANO.md)**: traz um pedido por perfil: problema de negócio para o Builder, perguntas técnicas para o Engineer.
+- **[Treino da conversa com a liderança](PLANO.md)**: põe a IA no papel de líder do time: ela ouve o seu projeto, faz 3 perguntas difíceis e diz se contrataria você.
+
+**O que vem junto**
+
+- **[Comparação dos dois perfis](PLANO.md)**: compara Builder e Engineer: onde cada um trabalha, a formação típica e se precisa programar a fundo.
+- **[Trilhas de cursos grátis](PLANO.md)**: indica 2 cursos para começar e mais 3 para cada perfil, na ordem de fazer, com os links.
+- **[Roteiro do projeto-prova](PLANO.md)**: orienta a criar um projeto para alguém real, medir antes e depois e resumir tudo em uma página.
+
 ---
 
 ## O processo, do início ao fim
